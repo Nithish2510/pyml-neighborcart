@@ -1,0 +1,15 @@
+user_id,item_id,rating
+u1,tea,5
+u1,coffee,1
+u1,cocoa,4
+u1,cookie,5
+u2,tea,4
+u2,coffee,1
+u2,cocoa,5
+u2,cookie,4
+u3,tea,1
+u3,coffee,5
+u3,cocoa,1
+u3,cookie,2
+u4,tea,5
+u4,coffee,1
